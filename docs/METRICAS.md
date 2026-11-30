@@ -12,8 +12,24 @@ Lo llena el agente de crecimiento en cada ejecución. Fuentes: GoatCounter (visi
 | 2026-11-05 | 0 (04-11) | 0 | ES 0 / EN 0 | ninguno | 0 | sin dato (pide iniciar sesión) | sin posts ni respuestas nuevas; últimos del 22-10: 9, 9, 7, 6, 4 vistas; 0 seguidores | 0 visitas en 7 días (baja vs. 02-11: 1). El contador de GoatCounter sí está instalado en la página (revisado). No se publicaron las respuestas sugeridas del 29-10, 30-10 ni 02-11. |
 | 2026-11-23 | 0 (22-11) | 0 | ES 0 / EN 0 | ninguno | 0 | sin dato (Tally pide iniciar sesión) | sin posts ni respuestas nuevas; últimos del 22-10: 10, 9, 8, 4 vistas; 0 seguidores | 0 visitas en 7 días (igual que 05-11). No hubo ejecuciones entre el 06 y el 22-11. No se publicaron las respuestas sugeridas anteriores. Competidor visto: Vectaurscan promociona un simulador Monte Carlo gratis parecido en X (ES). |
 | 2026-11-26 | 0 (25-11) | 0 | ES 0 / EN 0 | ninguno | 0 | sin dato (Tally pide iniciar sesión) | sin posts ni respuestas nuevas; últimos del 22-10: 10, 9, 9, 4 vistas; 0 seguidores | 0 visitas en 7 días (igual que 23-11). No se publicaron las respuestas sugeridas del 23-11. Las guías nuevas del 25-11 (costo real) aún sin visitas. |
+| 2026-11-30 | 0 (29-11) | 1 | ES 1 / EN 0 | desconocido 1 | 0 | sin dato (Tally pide iniciar sesión) | sin posts ni respuestas nuevas; últimos del 22-10: 10, 9, 9, 6, 4 vistas; 0 seguidores | 1 visita en 7 días (sube vs. 26-11: 0), desde Chile, Windows/Chrome, sin referer: probablemente el propio Felipe. No se publicaron las respuestas sugeridas del 26-11. |
 
 ## Respuestas sugeridas
+
+### 2026-11-30
+
+1. https://x.com/FrEmpire_Fx/status/2127042097861824552 (EN, ~31 mil vistas, sin link)
+   > $25K 1-Step + free reset. The reset is the real value: most attempts end on a normal losing streak, not a bad strategy, so a second try at the same rules is worth a lot. Then keep risk per trade low enough that 4 losses in a row can't hit the daily limit.
+2. https://x.com/Osteenblaaq/status/2127005749838479721 (EN, ~15 mil vistas, sin link)
+   > Fair. Beyond the brand, the rules decide most outcomes: daily loss limit vs your risk per trade, and EOD vs trailing drawdown. A firm that pays reliably but has rules that don't fit how you trade can still cost you more in fees than you expect.
+3. https://x.com/Tawhid0123/status/2127035399545733292 (EN, ~5,1 mil vistas, con link)
+   > Trust matters, but compare the rules too: the same strategy can have very different pass odds at two firms just from the daily loss limit and EOD vs trailing drawdown. Plug your win rate and R in first. Free sim: https://felipefg04.github.io/Pruebas-de-fondeo/en/
+4. https://x.com/DankoOdieGoku/status/2127034012619162038 (ES, ~270 vistas, sin link)
+   > ¡Buena operación! Piramidar en fondeo tiene un truco: si cada entrada nueva suma riesgo, un giro te puede llevar al límite diario de golpe. ¿Mueves el SL de las anteriores a break even antes de añadir? Así el riesgo total no crece.
+5. https://x.com/adnpozo/status/2127366297717780542 (ES, pocas vistas pero muy a tema, con link)
+   > Uf, pasa harto. Antes de la próxima conviene leer la regla de fin de semana y noticias, y ver si el drawdown es diario o trailing: eso cambia mucho la probabilidad de pasar. Hice un simulador gratis para comparar: https://felipefg04.github.io/Pruebas-de-fondeo/
+
+Nota 30-11: en español casi no hubo posts de 24 h con buena visibilidad sobre fondeo (miguelmadex, el más visto, ya se usó el 30-10). En inglés dominan los sorteos de cuentas.
 
 ### 2026-11-26
 
