@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Losing streak probability: how many losses in a row are normal? · Challenge Odds</title>
+<meta name="description" content="Exact losing streak table by win rate: the typical worst streak, the 9-out-of-10 streak, and how much to risk per trade to survive it in a prop firm challenge. Free simulator.">
+<link rel="canonical" href="https://felipefg04.github.io/Pruebas-de-fondeo/en/losing-streak-probability.html">
+<meta property="og:title" content="How many losses in a row are normal in trading?">
+<meta property="og:description" content="At a 45% win rate, the typical worst streak over 100 trades is 6 losses, and 1 time in 3 it reaches 8. Table and free simulator.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#0f6b72">
+<link rel="alternate" hreflang="es" href="https://felipefg04.github.io/Pruebas-de-fondeo/rachas-de-perdidas.html">
+<link rel="alternate" hreflang="en" href="https://felipefg04.github.io/Pruebas-de-fondeo/en/losing-streak-probability.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b72'/%3E%3Cpath d='M6 22l6-6 5 4 9-11' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How many losses in a row are normal?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your win rate and how many trades you take. Over 100 trades at a 45% win rate, the typical worst streak is 6 losses in a row, and in 9 out of 10 cases it stays at 10 or fewer. At a 55% win rate it is typically 5, and 7 or fewer in 9 out of 10 cases."}}, {"@type": "Question", "name": "Does a losing streak mean my strategy stopped working?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. At a 45% win rate, the chance of at least 8 losses in a row within 100 trades is 31%. Only a streak much longer than the table shows for your win rate, or many long streaks, is a sign that something changed."}}, {"@type": "Question", "name": "How much should I risk per trade to survive a losing streak?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the streak you plan for by your risk per trade: it should fit, with room to spare, inside the challenge's max loss. At a 45% win rate, plan for 10 losses in a row: at 1% risk that is almost a whole 10% limit, at 0.75% it is about 7.5%."}}]}
+</script>
+</head>
+<body>
+<div class="wrap" style="max-width:820px">
+  <nav class="top" aria-label="Main">
+    <a class="brand" href="./">Challenge <i>Odds</i></a>
+    <span class="lang" role="group" aria-label="Language / Idioma"><a href="../rachas-de-perdidas.html" hreflang="es" lang="es">Español</a><a aria-current="page" lang="en">English</a></span>
+  </nav>
+
+  <header>
+    <span class="eyebrow">Guide · losing streaks</span>
+    <h1>How many losses in a row are normal?</h1>
+    <p class="lede">A losing streak rarely means your strategy stopped working: it is part of trading. What decides whether you pass a challenge is whether your risk per trade is sized to survive it.</p>
+  </header>
+
+  <section class="section" aria-labelledby="r1">
+    <h2 id="r1">The short answer</h2>
+    <ol class="steps">
+      <li><b>Long streaks are normal</b><span>At a 45% win rate, the typical worst streak over 100 trades is 6 losses in a row, and 1 time in 3 it reaches 8 or more.</span></li>
+      <li><b>Plan for the "9 out of 10" streak</b><span>At a 45% win rate that is 10 losses in a row. At 55%, 7.</span></li>
+      <li><b>Streak × risk must fit in the drawdown</b><span>10 losses × 1% = 10%: the entire limit of many challenges. At 0.75% you keep some room.</span></li>
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="r2">
+    <h2 id="r2">Worst losing streak over 100 trades</h2>
+    <p>Exact calculation (not simulated), assuming every trade is independent with the same win probability. 100 trades is roughly the length of a 2-step challenge at 1–2 trades a day.</p>
+    <p class="note">Typical: half the time the worst streak is this long or longer. 9 of 10: in 9 out of 10 cases the worst streak is no longer than this.</p>
+    <div class="panel" style="overflow-x:auto">
+      <table style="border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums">
+        <thead><tr style="text-align:left;color:var(--muted);font-size:13px;vertical-align:bottom"><th style="padding:6px 4px">Win rate</th><th style="padding:6px 4px">Typical</th><th style="padding:6px 4px">9 of 10</th><th style="padding:6px 4px">5 or more</th><th style="padding:6px 4px">8 or more</th></tr></thead>
+        <tbody><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">35%</td><td style="padding:8px 4px;white-space:nowrap">9</td><td style="padding:8px 4px;white-space:nowrap">13</td><td style="padding:8px 4px;white-space:nowrap">≈100%</td><td style="padding:8px 4px;white-space:nowrap">69%</td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">40%</td><td style="padding:8px 4px;white-space:nowrap">7</td><td style="padding:8px 4px;white-space:nowrap">11</td><td style="padding:8px 4px;white-space:nowrap">98%</td><td style="padding:8px 4px;white-space:nowrap">49%</td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap"><b>45%</b></td><td style="padding:8px 4px;white-space:nowrap"><b>6</b></td><td style="padding:8px 4px;white-space:nowrap"><b>10</b></td><td style="padding:8px 4px;white-space:nowrap"><b>92%</b></td><td style="padding:8px 4px;white-space:nowrap"><b>31%</b></td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">50%</td><td style="padding:8px 4px;white-space:nowrap">6</td><td style="padding:8px 4px;white-space:nowrap">8</td><td style="padding:8px 4px;white-space:nowrap">81%</td><td style="padding:8px 4px;white-space:nowrap">17%</td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">55%</td><td style="padding:8px 4px;white-space:nowrap">5</td><td style="padding:8px 4px;white-space:nowrap">7</td><td style="padding:8px 4px;white-space:nowrap">65%</td><td style="padding:8px 4px;white-space:nowrap">8%</td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">60%</td><td style="padding:8px 4px;white-space:nowrap">4</td><td style="padding:8px 4px;white-space:nowrap">6</td><td style="padding:8px 4px;white-space:nowrap">46%</td><td style="padding:8px 4px;white-space:nowrap">4%</td></tr></tbody>
+      </table>
+    </div>
+    <p>At a 45% win rate, hitting 5 losses in a row somewhere in 100 trades happens 92% of the time: it is almost certain. A plan that breaks after 5 straight losses is not a plan for a challenge.</p>
+    <p>Over 250 trades (about a year at one trade a day) streaks get longer: at 45% the typical worst streak is 8, and the chance of 10 or more is 24%.</p>
+    <p class="note">A losing streak is not the same as drawdown: with mixed results (loss, loss, small win, loss…) the dip can be bigger than the longest streak. The simulator measures the full drawdown, not just streaks.</p>
+  </section>
+
+  <section class="section" aria-labelledby="r5">
+    <h2 id="r5">How to use it in a challenge</h2>
+    <ol class="steps">
+      <li><b>Max loss ÷ risk</b><span>With a 10% limit and 1% risk you survive 10 losses in a row; at 0.5%, 20. Compare it with the "9 of 10" column for your win rate.</span></li>
+      <li><b>Daily loss ÷ risk</b><span>That is the streak you survive within a single day. With a 5% daily limit and 1% risk, 5 losses. If you trade a lot per day, this limit bites first.</span></li>
+      <li><b>Don't size up to recover</b><span>After a streak, bigger size means the next normal streak (and it will come) costs more than the last one.</span></li>
+    </ol>
+  </section>
+
+  <section class="cta" aria-labelledby="r3">
+    <div>
+      <h2 id="r3" style="margin:0;font:700 20px/1.2 var(--f-display)">Test your own numbers</h2>
+      <p>The simulator runs thousands of challenges with your win rate and average win (or your real trades) at 10 risk levels, and shows how often a streak takes you out. Free, no sign-up, runs in your browser.</p>
+    </div>
+    <a class="btn" href="./">Open the simulator</a>
+  </section>
+
+  <section class="section" aria-labelledby="r4">
+    <h2 id="r4">FAQ</h2>
+    <details><summary>How many losses in a row are normal?</summary><p>Over 100 trades: at 45% win rate the typical worst streak is 6, and 10 or fewer in 9 out of 10 cases. At 55%, 5 and 7.</p></details>
+    <details><summary>Does a losing streak mean my strategy stopped working?</summary><p>Not necessarily. At 45% win rate, 8 in a row within 100 trades happens 31% of the time. Worry if the streak is much longer than the table.</p></details>
+    <details><summary>How much should I risk per trade to survive a losing streak?</summary><p>Planned streak × risk should fit inside max loss with room. At 45% win rate: 10 in a row × 1% ≈ a whole 10% limit; × 0.75% ≈ 7.5%.</p></details>
+  </section>
+
+  <footer>
+    <p class="note">Independent tool, not affiliated with any prop firm. Not financial advice; leveraged trading carries risk of loss. <a href="./">Simulator</a> · <a href="challenge-pass-rate.html">Guide: pass rate</a> · <a href="static-vs-trailing-drawdown.html">Guide: static vs. trailing drawdown</a> · <a href="risk-per-trade-challenge.html">Guide: risk per trade</a> · <a href="prop-firm-challenge-cost.html">Guide: real cost of getting funded</a> · <a href="privacy.html">Privacy</a></p>
+  </footer>
+</div>
+<script data-goatcounter="https://felipefg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

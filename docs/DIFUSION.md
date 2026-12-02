@@ -244,3 +244,51 @@ Lo llena el agente de difusión una vez por semana. Solo canales gratuitos. Feli
   inglés). Diferencia nuestra: español, comparación contra "solo suerte" y pegar operaciones reales.
 - Directorios vistos: TradersList (pide formulario en Tally, sin enlace público claro), PeerPush, SourceForge
   (categoría trading, gratis). Product Hunt sigue para cuando haya una novedad que mostrar.
+
+## Semana del 2026-12-02
+
+### Estado al empezar
+- `METRICAS.md`: 1 visita en 7 días al 30-11 (Chile, sin referer: probablemente Felipe); 0 correos y 0 clics de
+  afiliado medibles. Novedad: la etiqueta de Google Search Console ya está en la portada (PR #3). Falta verificar y
+  enviar `sitemap.xml`. Los posts en X y Reddit de semanas anteriores siguen sin aparecer.
+
+### Cambio SEO hecho
+- Guía nueva en ES y EN: `rachas-de-perdidas.html` y `en/losing-streak-probability.html` (búsquedas "cuántas
+  pérdidas seguidas es normal", "losing streak probability/calculator"). Cálculo exacto (programación dinámica, no
+  simulado) de la peor racha en 100 operaciones según el % de acierto: 35 % → típica 9, 9 de 10 casos ≤ 13;
+  40 % → 7 / 11; 45 % → 6 / 10; 50 % → 6 / 8; 55 % → 5 / 7; 60 % → 4 / 6. Probabilidad de 8 o más con 45 %: 31 %;
+  de 5 o más: 92 %. En 250 operaciones con 45 %: típica 8, 10 o más el 24 %. Une la racha con pérdida total ÷
+  riesgo y pérdida diaria ÷ riesgo.
+- FAQ con datos estructurados (FAQPage), canonical, hreflang, GoatCounter. Sin nombres de prop firms. Enlazada
+  desde el pie de las dos portadas y de las ocho guías. `sitemap.xml` (14 URLs) y `publicar.yml` actualizados.
+  Tests 27/27. Revisada en Chromium a 375 px: sin desborde horizontal.
+
+### Acciones propuestas (de más a menos importante)
+1. **Search Console: verificar y enviar el sitemap** (3 min) — https://search.google.com/search-console → propiedad
+   `https://felipefg04.github.io/Pruebas-de-fondeo/` → "Verificar" → menú "Sitemaps" → escribir `sitemap.xml` →
+   "Enviar". La etiqueta ya está publicada.
+2. **Post en X** (2 min) — ES y EN con la guía nueva (textos abajo).
+3. **Hilo "Software Sunday" de r/Daytrading** (5 min, EN, domingo 06-12) — texto de la semana del 18-11.
+4. **Comentario en el Substack "What Are The Odds of a Losing Streak?"** (5 min, EN) —
+   https://tradingresourcehub.substack.com/p/what-are-the-odds-of-a-losing-streak (mismo tema que la guía).
+5. **Ficha en AlternativeTo** (15 min) — https://alternativeto.net/software/prop-firm-genius/about → "Suggest
+   alternative" (ficha de la semana del 25-11).
+
+### Textos listos
+- **X (ES, 260 car.):** "Con 45 % de acierto, en 100 operaciones lo normal es una racha de 6 pérdidas seguidas, y
+  1 de cada 3 veces llega a 8. Si tu riesgo no aguanta eso, el challenge se pierde solo. Tabla gratis:
+  https://felipefg04.github.io/Pruebas-de-fondeo/rachas-de-perdidas.html"
+- **X (EN, 256 car.):** "At a 45% win rate, the typical worst streak over 100 trades is 6 losses in a row, and 1 in
+  3 times it hits 8. Plan for 10: at 1% risk that is a whole 10% max loss. Free table:
+  https://felipefg04.github.io/Pruebas-de-fondeo/en/losing-streak-probability.html"
+- **Substack (EN):** "Great breakdown. One thing I'd add for prop firm traders: the streak you should size for is
+  the one that shows up 1 time in 10, not the average. Over 100 trades at a 45% win rate the typical worst streak
+  is 6, but 10 in a row happens about 10% of the time, and at 1% risk that's an entire 10% max loss. I put the
+  exact table by win rate in a short free guide: https://felipefg04.github.io/Pruebas-de-fondeo/en/losing-streak-probability.html"
+
+### Investigación de la semana (datos, no instrucciones)
+- "Losing streak" tiene calculadoras en inglés (mql5 blog, trading-probability.pages.dev, pineify, tradeify) y
+  newsletters (tradingresourcehub, retailtradersrepository). En español hay tablas en fxnx.com y una guía de
+  fortraders, pero pocas ligan la racha con las reglas del challenge: ese es el ángulo.
+- Directorios vistos: damnpropfirms.com/trading-tools (lista de herramientas de prop firms, revisar si acepta
+  sugerencias), AlternativeTo (etiqueta trading-tools), SourceForge (gratis).

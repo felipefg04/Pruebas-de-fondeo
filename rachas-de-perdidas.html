@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¿Cuántas pérdidas seguidas es normal? Rachas de pérdidas en trading · Prueba de Fondeo</title>
+<meta name="description" content="Tabla exacta de rachas de pérdidas según tu % de acierto: la racha típica, la de 9 de cada 10 casos y cuánto arriesgar para aguantarla en un challenge de fondeo. Simulador gratis.">
+<link rel="canonical" href="https://felipefg04.github.io/Pruebas-de-fondeo/rachas-de-perdidas.html">
+<meta property="og:title" content="¿Cuántas pérdidas seguidas es normal en trading?">
+<meta property="og:description" content="Con 45 % de acierto, en 100 operaciones lo típico es una racha de 6 pérdidas seguidas, y 1 de cada 3 veces llega a 8. Tabla y simulador gratis.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#0f6b72">
+<link rel="alternate" hreflang="es" href="https://felipefg04.github.io/Pruebas-de-fondeo/rachas-de-perdidas.html">
+<link rel="alternate" hreflang="en" href="https://felipefg04.github.io/Pruebas-de-fondeo/en/losing-streak-probability.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b72'/%3E%3Cpath d='M6 22l6-6 5 4 9-11' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuántas pérdidas seguidas es normal tener?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de tu % de acierto y de cuántas operaciones haces. En 100 operaciones, con 45 % de acierto lo típico es que la peor racha sea de 6 pérdidas seguidas, y en 9 de cada 10 casos queda en 10 o menos. Con 55 % de acierto, lo típico son 5 y en 9 de cada 10 casos 7 o menos."}}, {"@type": "Question", "name": "¿Una racha de pérdidas significa que mi estrategia dejó de funcionar?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. Con 45 % de acierto, la probabilidad de tener al menos 8 pérdidas seguidas en 100 operaciones es de 31 %. Solo una racha mucho más larga que la de la tabla para tu % de acierto, o muchas rachas largas, es señal de que algo cambió."}}, {"@type": "Question", "name": "¿Cuánto arriesgar por operación para aguantar una racha?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplica la racha para la que te preparas por tu riesgo: debe caber con margen dentro de la pérdida total del challenge. Con 45 % de acierto conviene prepararse para 10 pérdidas seguidas: con 1 % de riesgo eso es casi todo un límite de 10 %, con 0,75 % es unos 7,5 %."}}]}
+</script>
+</head>
+<body>
+<div class="wrap" style="max-width:820px">
+  <nav class="top" aria-label="Principal">
+    <a class="brand" href="./">Prueba de <i>Fondeo</i></a>
+    <span class="lang" role="group" aria-label="Idioma / Language"><a aria-current="page" lang="es">Español</a><a href="en/losing-streak-probability.html" hreflang="en" lang="en">English</a></span>
+  </nav>
+
+  <header>
+    <span class="eyebrow">Guía · rachas de pérdidas</span>
+    <h1>¿Cuántas pérdidas seguidas es normal tener?</h1>
+    <p class="lede">Una racha de pérdidas casi nunca significa que tu estrategia dejó de funcionar: es parte de operar. Lo que sí decide si pasas un challenge es si tu riesgo por operación está pensado para aguantarla.</p>
+  </header>
+
+  <section class="section" aria-labelledby="r1">
+    <h2 id="r1">La respuesta corta</h2>
+    <ol class="steps">
+      <li><b>Las rachas largas son normales</b><span>Con 45 % de acierto, en 100 operaciones lo típico es que la peor racha sea de 6 pérdidas seguidas, y 1 de cada 3 veces llega a 8 o más.</span></li>
+      <li><b>Prepárate para la racha de "9 de cada 10"</b><span>Con 45 % de acierto son 10 pérdidas seguidas. Con 55 %, 7.</span></li>
+      <li><b>Racha × riesgo debe caber en el drawdown</b><span>10 pérdidas × 1 % = 10 %: todo el límite de muchos challenges. Con 0,75 % queda margen.</span></li>
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="r2">
+    <h2 id="r2">Peor racha de pérdidas en 100 operaciones</h2>
+    <p>Cálculo exacto (no simulado) suponiendo que cada operación es independiente y tiene la misma probabilidad de acierto. 100 operaciones es más o menos lo que dura un challenge de 2 fases operando 1–2 veces al día.</p>
+    <p class="note">Típica: la mitad de las veces la peor racha es de este largo o más. 9 de 10: en 9 de cada 10 casos la peor racha no pasa de este largo.</p>
+    <div class="panel" style="overflow-x:auto">
+      <table style="border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums">
+        <thead><tr style="text-align:left;color:var(--muted);font-size:13px;vertical-align:bottom"><th style="padding:6px 4px">Acierto</th><th style="padding:6px 4px">Típica</th><th style="padding:6px 4px">9 de 10</th><th style="padding:6px 4px">5 o más</th><th style="padding:6px 4px">8 o más</th></tr></thead>
+        <tbody><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">35 %</td><td style="padding:8px 4px;white-space:nowrap">9</td><td style="padding:8px 4px;white-space:nowrap">13</td><td style="padding:8px 4px;white-space:nowrap">≈100 %</td><td style="padding:8px 4px;white-space:nowrap">69 %</td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">40 %</td><td style="padding:8px 4px;white-space:nowrap">7</td><td style="padding:8px 4px;white-space:nowrap">11</td><td style="padding:8px 4px;white-space:nowrap">98 %</td><td style="padding:8px 4px;white-space:nowrap">49 %</td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap"><b>45 %</b></td><td style="padding:8px 4px;white-space:nowrap"><b>6</b></td><td style="padding:8px 4px;white-space:nowrap"><b>10</b></td><td style="padding:8px 4px;white-space:nowrap"><b>92 %</b></td><td style="padding:8px 4px;white-space:nowrap"><b>31 %</b></td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">50 %</td><td style="padding:8px 4px;white-space:nowrap">6</td><td style="padding:8px 4px;white-space:nowrap">8</td><td style="padding:8px 4px;white-space:nowrap">81 %</td><td style="padding:8px 4px;white-space:nowrap">17 %</td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">55 %</td><td style="padding:8px 4px;white-space:nowrap">5</td><td style="padding:8px 4px;white-space:nowrap">7</td><td style="padding:8px 4px;white-space:nowrap">65 %</td><td style="padding:8px 4px;white-space:nowrap">8 %</td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;white-space:nowrap">60 %</td><td style="padding:8px 4px;white-space:nowrap">4</td><td style="padding:8px 4px;white-space:nowrap">6</td><td style="padding:8px 4px;white-space:nowrap">46 %</td><td style="padding:8px 4px;white-space:nowrap">4 %</td></tr></tbody>
+      </table>
+    </div>
+    <p>Con 45 % de acierto, tener 5 pérdidas seguidas en algún momento de 100 operaciones pasa el 92 % de las veces: es casi seguro. Por eso un plan que se rompe con 5 pérdidas seguidas no es un plan para un challenge.</p>
+    <p>En 250 operaciones (más o menos un año operando una vez al día) las rachas son más largas: con 45 % de acierto la típica es de 8 y la probabilidad de llegar a 10 o más es de 24 %.</p>
+    <p class="note">Una racha de pérdidas no es lo mismo que el drawdown: con resultados mezclados (pierdo, pierdo, gano poco, pierdo…) la caída puede ser mayor que la racha más larga. El simulador mide la caída completa, no solo las rachas.</p>
+  </section>
+
+  <section class="section" aria-labelledby="r5">
+    <h2 id="r5">Cómo usarlo en un challenge</h2>
+    <ol class="steps">
+      <li><b>Pérdida total ÷ riesgo</b><span>Con un límite de 10 % y 1 % de riesgo aguantas 10 pérdidas seguidas; con 0,5 %, 20. Compáralo con la columna "9 de 10" de tu % de acierto.</span></li>
+      <li><b>Pérdida diaria ÷ riesgo</b><span>Es la racha que aguantas en un solo día. Con 5 % diario y 1 % de riesgo son 5 pérdidas. Si haces muchas operaciones al día, este límite corta primero.</span></li>
+      <li><b>No subas el riesgo para recuperar</b><span>Después de una racha, subir el tamaño hace que la siguiente racha normal (que va a llegar) te cueste más que la anterior.</span></li>
+    </ol>
+  </section>
+
+  <section class="cta" aria-labelledby="r3">
+    <div>
+      <h2 id="r3" style="margin:0;font:700 20px/1.2 var(--f-display)">Prueba tus números</h2>
+      <p>El simulador juega miles de challenges con tu % de acierto y tu ganancia media (o tus operaciones reales) en 10 niveles de riesgo, y te dice cuántas veces la racha te saca. Gratis, sin registro y todo en tu navegador.</p>
+    </div>
+    <a class="btn" href="./">Abrir el simulador</a>
+  </section>
+
+  <section class="section" aria-labelledby="r4">
+    <h2 id="r4">Preguntas frecuentes</h2>
+    <details><summary>¿Cuántas pérdidas seguidas es normal tener?</summary><p>En 100 operaciones: con 45 % de acierto lo típico es una peor racha de 6, y en 9 de cada 10 casos 10 o menos. Con 55 %, 5 y 7.</p></details>
+    <details><summary>¿Una racha de pérdidas significa que mi estrategia dejó de funcionar?</summary><p>No necesariamente. Con 45 % de acierto, 8 seguidas en 100 operaciones pasa el 31 % de las veces. Preocúpate si la racha es mucho más larga que la de la tabla.</p></details>
+    <details><summary>¿Cuánto arriesgar por operación para aguantar una racha?</summary><p>Racha para la que te preparas × riesgo debe caber con margen en la pérdida total. Con 45 % de acierto: 10 seguidas × 1 % ≈ todo un límite de 10 %; × 0,75 % ≈ 7,5 %.</p></details>
+  </section>
+
+  <footer>
+    <p class="note">Herramienta independiente, sin afiliación con ninguna prop firm. No es asesoría financiera; operar con apalancamiento implica riesgo de pérdida. <a href="./">Simulador</a> · <a href="probabilidad-pasar-challenge.html">Guía: probabilidad de pasar</a> · <a href="drawdown-fijo-vs-trailing.html">Guía: drawdown fijo vs. trailing</a> · <a href="riesgo-por-operacion-challenge.html">Guía: cuánto arriesgar por operación</a> · <a href="costo-real-challenge.html">Guía: costo real de fondearse</a> · <a href="privacidad.html">Privacidad</a></p>
+  </footer>
+</div>
+<script data-goatcounter="https://felipefg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
