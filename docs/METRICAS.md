@@ -13,8 +13,22 @@ Lo llena el agente de crecimiento en cada ejecución. Fuentes: GoatCounter (visi
 | 2026-11-23 | 0 (22-11) | 0 | ES 0 / EN 0 | ninguno | 0 | sin dato (Tally pide iniciar sesión) | sin posts ni respuestas nuevas; últimos del 22-10: 10, 9, 8, 4 vistas; 0 seguidores | 0 visitas en 7 días (igual que 05-11). No hubo ejecuciones entre el 06 y el 22-11. No se publicaron las respuestas sugeridas anteriores. Competidor visto: Vectaurscan promociona un simulador Monte Carlo gratis parecido en X (ES). |
 | 2026-11-26 | 0 (25-11) | 0 | ES 0 / EN 0 | ninguno | 0 | sin dato (Tally pide iniciar sesión) | sin posts ni respuestas nuevas; últimos del 22-10: 10, 9, 9, 4 vistas; 0 seguidores | 0 visitas en 7 días (igual que 23-11). No se publicaron las respuestas sugeridas del 23-11. Las guías nuevas del 25-11 (costo real) aún sin visitas. |
 | 2026-11-30 | 0 (29-11) | 1 | ES 1 / EN 0 | desconocido 1 | 0 | sin dato (Tally pide iniciar sesión) | sin posts ni respuestas nuevas; últimos del 22-10: 10, 9, 9, 6, 4 vistas; 0 seguidores | 1 visita en 7 días (sube vs. 26-11: 0), desde Chile, Windows/Chrome, sin referer: probablemente el propio Felipe. No se publicaron las respuestas sugeridas del 26-11. |
+| 2026-12-03 | 0 (02-12) | 1 | ES 1 / EN 0 | desconocido 1 | 0 | sin dato (Tally pide iniciar sesión) | sin posts ni respuestas nuevas; últimos del 22-10: 6, 6, 5, 3, 2, 2, 1 vistas; 0 seguidores | 1 visita en 7 días (igual que 30-11), la misma de Chile/Windows sin referer (probablemente Felipe). Guía de rachas del 02-12 aún sin visitas. No se publicaron las respuestas sugeridas del 30-11. |
 
 ## Respuestas sugeridas
+
+### 2026-12-03
+
+1. https://x.com/_not_a_fish/status/2128330627179237573 (EN, ~7,8 mil vistas, sin link)
+   > Exactly. A buffer you must build before the first payout is a second phase with a different name. Worth comparing total cost to first payout, not the sticker price: a cheaper 1-step with a buffer can end up costing more than a clean 2-step.
+2. https://x.com/UzayrCapital/status/2128434550040666385 (EN, ~940 vistas, con link)
+   > Rough start, but 4-5 losses in a row is normal even with a solid edge. The key is that risk per trade lets you absorb 8+ in a row without touching the drawdown. Free sim to check your odds with your real stats: https://felipefg04.github.io/Pruebas-de-fondeo/en/
+3. https://x.com/TraderYush/status/2128322228173549701 (EN, ~4,1 mil vistas, sin link)
+   > Would love a part on sizing across accounts: how much risk per trade so a normal losing streak doesn't hit the daily limit on all of them at once. That's where most scaling plans break, not the setup.
+4. https://x.com/bregen_/status/2128071782196298086 (ES, ~1,8 mil vistas, con link)
+   > Pasa harto: subir el riesgo para cerrar los días mínimos vuelve una cuenta casi lista una moneda al aire. Con los días gordos hechos, el riesgo mínimo suele bastar. Hice un simulador gratis para verlo: https://felipefg04.github.io/Pruebas-de-fondeo/
+5. https://x.com/sergioXBT/status/2128165031158145135 (ES, ~1,9 mil vistas, sin link)
+   > Se agradece mostrar los gastos, casi nadie lo hace. Ese 38 % de margen sale de cuántos challenges hay que pagar por cada payout. ¿Llevas la cuenta de tu tasa de aprobación? Con ella se puede ver si conviene más subir o bajar el riesgo.
 
 ### 2026-11-30
 
