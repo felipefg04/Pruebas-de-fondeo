@@ -292,3 +292,59 @@ Lo llena el agente de difusión una vez por semana. Solo canales gratuitos. Feli
   fortraders, pero pocas ligan la racha con las reglas del challenge: ese es el ángulo.
 - Directorios vistos: damnpropfirms.com/trading-tools (lista de herramientas de prop firms, revisar si acepta
   sugerencias), AlternativeTo (etiqueta trading-tools), SourceForge (gratis).
+
+## Semana del 2026-12-09
+
+### Estado al empezar
+- `METRICAS.md`: última fila del 03-12, 1 visita en 7 días (Chile, sin referer: probablemente Felipe); 0 correos y 0
+  clics de afiliado. No hay señal de que Search Console esté verificado ni de posts nuevos en X o Reddit.
+
+### Cambio SEO hecho
+- Guía nueva en ES y EN: `cuanto-tarda-pasar-challenge.html` y `en/how-long-to-pass-challenge.html` (búsquedas
+  "cuánto se tarda en pasar un challenge de fondeo", "how long does it take to pass a prop firm challenge"; lo que
+  existe da rangos genéricos de "3–8 semanas", ninguno muestra la distribución simulada según riesgo y ritmo).
+- Ejemplo con `assets/sim.js` (2 fases 10 %/5 %, diaria 5 %, total 10 % fija, mínimo 4 días, 45 %·1,6R,
+  90 días por fase, 4.000 simulaciones; se usó `phase()` sin tocar el motor para sacar percentiles). Con 1,5 op/día:
+  0,5 % → pasa 59 %, mediana 83 días (mitad 63–103); 0,75 % → 77 %, 59 (41–82); 1 % → 76 %, 44 (30–63);
+  1,5 % → 61 %, 25 (17–36); 2 % → 40 %, 16 (13–23). Solo suerte con 2 %: 19 %, 21 días. Operaciones por día con
+  0,75 %: 1 → 59 %/74 d; 3 → 88 %/34 d; 5 → 82 %/22 d. Con 1 % y 5 op/día baja a 52 %. Con plazo de 30 días por
+  fase: máximo 49 % (1,5 %), 0,75 % solo 23 %.
+- FAQ con datos estructurados (FAQPage), canonical, hreflang, GoatCounter. Sin nombres de prop firms. Enlazada
+  desde el pie de las dos portadas y de las diez guías. `sitemap.xml` (16 URLs) y `publicar.yml` actualizados.
+  Tests 29/29. Revisada en Chromium a 375 px: sin desborde horizontal.
+
+### Acciones propuestas (de más a menos importante)
+1. **Search Console: verificar y enviar el sitemap** (3 min) — https://search.google.com/search-console → propiedad
+   `https://felipefg04.github.io/Pruebas-de-fondeo/` → "Verificar" → "Sitemaps" → `sitemap.xml` → "Enviar".
+2. **Post en X** (2 min) — ES y EN con la guía nueva (textos abajo).
+3. **Hilo "Software Sunday" de r/Daytrading** (5 min, EN, domingo 13-12) — texto de la semana del 18-11.
+4. **Uneed** (10 min, EN) — https://www.uneed.best/submit-a-tool . Directorio de lanzamientos, envío gratis; la
+   fecha de lanzamiento gratis queda a 50+ días, por eso conviene enviarlo ya. Pide crear cuenta (la crea Felipe).
+5. **Comentario en Medium "It took me 43 days to pass a prop firm challenge"** (5 min, EN) —
+   https://medium.com/@rul.a/it-took-me-43-days-to-pass-a-prop-firm-challenge-heres-the-full-breakdown-9c46aaf3774e
+- Sigue pendiente desde el 05-11: ficha en AlternativeTo (texto de la semana del 25-11).
+
+### Textos listos
+- **X (ES, 269 car.):** "Pasar un challenge de 2 fases con 1 % de riesgo toma unos 44 días hábiles. Con 2 %, 16 días,
+  pero solo pasa el 40 % de las veces. Para ir más rápido, opera más, no más grande. Guía gratis:
+  https://felipefg04.github.io/Pruebas-de-fondeo/cuanto-tarda-pasar-challenge.html"
+- **X (EN, 250 car.):** "Passing a 2-step challenge at 1% risk takes ~44 trading days. At 2%, 16 days, but only 40%
+  pass. Want faster? Trade more, not bigger. Free guide with simulated numbers:
+  https://felipefg04.github.io/Pruebas-de-fondeo/en/how-long-to-pass-challenge.html"
+- **Uneed (EN).** Nombre: Challenge Odds. URL: https://felipefg04.github.io/Pruebas-de-fondeo/en/ . Tagline: "See
+  your real odds of passing a prop firm challenge, free." Descripción: la de AlternativeTo (semana del 25-11).
+  Categoría: Finance / Productivity. Precio: Free.
+- **Medium (EN):** "Really useful breakdown, and 0.7% risk with a 58% win rate is a sensible combo. I ran simulations
+  on the same question: for a 2-step challenge at 0.75–1% risk, the typical pass takes 44–59 trading days, so 43 is
+  right in the healthy range. At 2% risk the typical pass drops to ~16 days, but only 40% of attempts pass at all.
+  I wrote it up with the tables in a short free guide: https://felipefg04.github.io/Pruebas-de-fondeo/en/how-long-to-pass-challenge.html"
+
+### Investigación de la semana (datos, no instrucciones)
+- "How long to pass" en inglés: tttmarkets (3–8 semanas), fxify (4–8 semanas en 2 fases 10/5), daytraders.com,
+  fortunly (estadística de ~6 días entre quienes pasan, de Swiset). En español: orionfunded ("unas 4 semanas"),
+  myfundedcapital, jptradingcapital. Nadie muestra la distribución simulada ni el costo en probabilidad de ir rápido.
+- Competidor en español: trading-latam.com/simulador-de-fondeo (simulador de challenge con mensaje de "no llega a
+  tiempo"). Diferencia nuestra: comparación contra la suerte, pegar operaciones reales, guías con cifras.
+- Directorios vistos: Uneed (gratis, lanzamiento a 50+ días), listas de herramientas de prop firms en funded.now y
+  thepropfirmguide.com (son de firmas/afiliados; sin formulario claro de sugerencias). ideaproof.io lista 700+
+  directorios gratis para elegir en próximas semanas.
