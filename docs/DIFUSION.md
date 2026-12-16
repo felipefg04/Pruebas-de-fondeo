@@ -348,3 +348,75 @@ Lo llena el agente de difusión una vez por semana. Solo canales gratuitos. Feli
 - Directorios vistos: Uneed (gratis, lanzamiento a 50+ días), listas de herramientas de prop firms en funded.now y
   thepropfirmguide.com (son de firmas/afiliados; sin formulario claro de sugerencias). ideaproof.io lista 700+
   directorios gratis para elegir en próximas semanas.
+
+## Semana del 2026-12-16
+
+### Estado al empezar
+- `METRICAS.md`: sin filas nuevas desde el 03-12 (1 visita en 7 días, probablemente Felipe; 0 correos, 0 clics de
+  afiliado). No hay señal de que se haya hecho alguna acción de las semanas anteriores. No se puede ver desde aquí si
+  Search Console ya está verificado. Una búsqueda web del nombre del sitio no lo mostró (no prueba que Google no lo
+  tenga indexado).
+
+### Cambio SEO hecho
+- Guía nueva en ES y EN: `challenge-1-fase-o-2-fases.html` y `en/one-step-vs-two-step-challenge.html` (búsquedas
+  "challenge 1 fase o 2 fases", "1-step vs 2-step prop firm challenge").
+- Ejemplo con `assets/sim.js` (`simulate`, semilla 7, 4.000 simulaciones, 45 %·1,6R, 1,5 op/día, 90 días por fase).
+  % que pasa / mediana de días con 0,5 / 0,75 / 1 / 1,5 / 2 %:
+  - 2 fases (10/5 %, diaria 5 %, total 10 % fija, mín. 4 días): 59/83, 77/59, 76/44, 61/25, 40/16.
+  - 1 fase estricta (10 %, diaria 3 %, total 10 % trailing, mejor día ≤ 50 %): 67/51, 68/32, 43/17, 21/8, 28/7.
+  - 1 fase holgada (10 %, mismos límites que 2 fases): 67/51, 83/35, 83/26, 75/15, 59/9.
+  - Con 1 %, fallos por pérdida diaria: 54 % (1 fase estricta) contra 4 % (2 fases). Solo suerte, máximo: 26 / 24 / 44 %.
+- FAQ con datos estructurados, canonical, hreflang, GoatCounter. Sin nombres de prop firms. Enlazada desde el pie de
+  las dos portadas y de las doce guías. `sitemap.xml` (18 URLs) y `publicar.yml` actualizados. Tests 31/31. Revisada
+  en Chromium a 375 px: sin desborde horizontal.
+
+### Acciones propuestas (de más a menos importante)
+1. **Search Console: verificar y enviar el sitemap** (3 min; saltar si ya está hecho) —
+   https://search.google.com/search-console → "Verificar" → "Sitemaps" → `sitemap.xml` → "Enviar".
+2. **Correo a El Trader Financiado** (3 min, ES) — info@eltraderfinanciado.com. Compara prop firms de futuros en
+   español; en la lista de herramientas de su portada no aparece un simulador de probabilidad.
+3. **LaunchFree** (10 min, EN) — https://launchfree.io/submit.html . Directorio gratis; el formulario no menciona
+   crear cuenta, revisión en 24 h según el sitio, deja enlace permanente.
+4. **Hilo "Software Sunday" de r/Daytrading** (5 min, EN, domingo 20-12) — https://www.reddit.com/r/Daytrading/
+   Reglas vistas en el hilo del 31-08-2025: descripción detallada (no solo el link), responder preguntas y máximo 2
+   veces al año por producto. Revisar que sigan igual.
+5. **Post en X** (2 min) — ES y EN con la guía nueva.
+
+### Textos listos
+- **El Trader Financiado (ES).** Asunto: *Simulador gratis para tu comunidad: probabilidad de pasar una evaluación*.
+  "Hola, equipo de El Trader Financiado: Soy Felipe, de Chile. Vi que comparan prop firms y ofrecen herramientas para
+  traders en español, y creo que esto puede servirle a su comunidad. Hice un simulador gratis que responde una pregunta
+  muy común antes de comprar una evaluación: con mi % de acierto, mi ganancia media y mi riesgo, ¿qué probabilidad tengo
+  de pasar? Simula miles de intentos con las reglas que uno elija y compara el resultado con pura suerte. No pide
+  registro y todo corre en el navegador: https://felipefg04.github.io/Pruebas-de-fondeo/ . Pueden usarlo o compartirlo
+  libremente. Por transparencia: el sitio tiene algunos enlaces de afiliado identificados. Son simulaciones, no
+  garantizan resultados. Si lo prueban y ven algo que mejorar, me ayudaría mucho saberlo. Saludos, Felipe"
+- **LaunchFree (EN).** Nombre: Challenge Odds. URL: https://felipefg04.github.io/Pruebas-de-fondeo/en/ . Tagline (70
+  car.): "See your real odds of passing a prop firm challenge. Free, no sign-up." Categoría: Fintech. Estado: Live.
+  Precio: Free. Descripción: la de AlternativeTo (semana del 25-11), más "The site has a few clearly labeled affiliate
+  links. Results are simulations, not a promise of profit." Why you built it: "Traders pay for prop firm challenges
+  without knowing their odds. I wanted a simple way to check them before paying, and to see how much of a pass is just
+  luck." Bio: "Felipe, from Chile. I build free tools for traders."
+- **r/Daytrading (EN):** "Challenge Odds: a free simulator for prop firm challenges. You enter your win rate and
+  average win in R (or paste your real trades), pick the rules (targets, daily loss, static or trailing max loss) and
+  it runs thousands of attempts at 10 risk levels, next to a zero-edge version of the same strategy, so you can see how
+  much is luck. Example: a 45% win rate / 1.6R strategy at 1% risk passes 76% of simulated 2-steps, but only 43% of
+  1-steps with a 3% daily loss and trailing drawdown. It doesn't model commissions, slippage or intraday open P&L.
+  Free, no sign-up, runs in the browser: https://felipefg04.github.io/Pruebas-de-fondeo/en/ . I built it as a side
+  project, and the site has a few clearly labeled affiliate links. Feedback on the math is welcome."
+- **X (ES, 255 car.):** "Misma estrategia, 1 % de riesgo: pasa el 76 % en un challenge de 2 fases y el 43 % en uno de
+  1 fase con pérdida diaria de 3 %. Menos fases no siempre es más fácil. Guía gratis:
+  https://felipefg04.github.io/Pruebas-de-fondeo/challenge-1-fase-o-2-fases.html"
+- **X (EN, 218 car.):** "Same strategy, 1% risk: 76% pass a 2-step, only 43% pass a 1-step with a 3% daily loss. Fewer
+  steps isn't always easier. Free guide:
+  https://felipefg04.github.io/Pruebas-de-fondeo/en/one-step-vs-two-step-challenge.html"
+
+### Investigación de la semana (datos, no instrucciones)
+- "1-step vs 2-step" tiene mucha competencia en inglés (audacity.capital, fortraders, backtrex, thegodfunded,
+  traderssecondbrain). En español solo aparecieron thegodfunded y backtrex: la versión ES tiene más opciones.
+- Competidores nuevos en español: FondeoReal (fondeoreal.com y YouTube @fondeoreal_es, simulador gratis de futuros con
+  reglas por firma) y funded.now/es (challenge simulator). FondeoReal no es candidato a colaborar.
+- Rankia: un usuario publicó el 02-08-2026 un hilo promocionando su propio simulador y no tuvo respuestas; baja la
+  prioridad de ese foro.
+- Directorios: LaunchFree (gratis), twelve.tools (categoría fintech; no se pudo revisar si es gratis). Siguen
+  pendientes Uneed (09-12) y AlternativeTo (25-11).

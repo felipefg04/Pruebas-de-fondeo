@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¿Challenge de 1 fase o de 2 fases? Cuál es más fácil de pasar · Prueba de Fondeo</title>
+<meta name="description" content="Challenge de 1 fase o 2 fases: probabilidad de pasar y días típicos según el riesgo, con la misma estrategia simulada. Guía y simulador gratis.">
+<link rel="canonical" href="https://felipefg04.github.io/Pruebas-de-fondeo/challenge-1-fase-o-2-fases.html">
+<meta property="og:title" content="¿Challenge de 1 fase o de 2 fases? Cuál es más fácil de pasar">
+<meta property="og:description" content="Con 1 % de riesgo, la misma estrategia pasa el 76 % en 2 fases y el 43 % en 1 fase estricta. Ejemplos simulados y simulador gratis.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#0f6b72">
+<link rel="alternate" hreflang="es" href="https://felipefg04.github.io/Pruebas-de-fondeo/challenge-1-fase-o-2-fases.html">
+<link rel="alternate" hreflang="en" href="https://felipefg04.github.io/Pruebas-de-fondeo/en/one-step-vs-two-step-challenge.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b72'/%3E%3Cpath d='M6 22l6-6 5 4 9-11' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Qué es más fácil de pasar, un challenge de 1 fase o de 2 fases?", "acceptedAnswer": {"@type": "Answer", "text": "Con los mismos límites, el de 1 fase: en el ejemplo simulado, 83 % contra 77 % con el mejor riesgo de cada uno. Pero si el de 1 fase tiene pérdida diaria de 3 % y drawdown trailing, baja a 68 % y el de 2 fases resulta más fácil."}}, {"@type": "Question", "name": "¿Cuánto arriesgar por operación en un challenge de 1 fase?", "acceptedAnswer": {"@type": "Answer", "text": "Con pérdida diaria de 3 %, lo mejor en el ejemplo fue 0,5 a 0,75 % por operación (67 a 68 %). Con 1 % bajó a 43 %, porque 3 pérdidas en un día ya tocan el límite."}}, {"@type": "Question", "name": "¿Cuál se pasa más rápido?", "acceptedAnswer": {"@type": "Answer", "text": "El de 1 fase. Con 0,75 % de riesgo, quien pasa tarda típicamente 32 a 35 días hábiles, contra 59 en el de 2 fases."}}, {"@type": "Question", "name": "¿Conviene pagar más por un challenge de 1 fase?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de tu probabilidad en cada uno. Divide el precio por la probabilidad de pasar y compara ese costo esperado, además de las reglas de la cuenta fondeada."}}]}
+</script>
+</head>
+<body>
+<div class="wrap" style="max-width:820px">
+  <nav class="top" aria-label="Principal">
+    <a class="brand" href="./">Prueba de <i>Fondeo</i></a>
+    <span class="lang" role="group" aria-label="Idioma / Language"><a aria-current="page" lang="es">Español</a><a href="en/one-step-vs-two-step-challenge.html" hreflang="en" lang="en">English</a></span>
+  </nav>
+  <header>
+    <span class="eyebrow">Guía · 1 fase o 2 fases</span>
+    <h1>¿Challenge de 1 fase o de 2 fases? Cuál es más fácil de pasar</h1>
+    <p class="lede">El número de fases importa menos de lo que parece. Lo que más decide es la pérdida diaria que te permiten y cuánto arriesgas por operación.</p>
+  </header>
+
+  <section class="section" aria-labelledby="r1">
+    <h2 id="r1">La respuesta corta</h2>
+    <ol class="steps">
+      <li><b>Con las mismas reglas, 1 fase es más fácil</b><span>Es lógico: hay una meta menos. En el ejemplo, lo mejor sube de 77 % a 83 % y se tarda casi la mitad.</span></li>
+      <li><b>Pero la de 1 fase suele traer reglas más estrictas</b><span>Con pérdida diaria de 3 % y drawdown trailing, lo mejor baja a 68 %, menos que en 2 fases.</span></li>
+      <li><b>En 1 fase estricta, baja el riesgo</b><span>Con 1 % por operación, 3 pérdidas en un día ya tocan el límite de 3 %. La probabilidad cae de 68 % a 43 %.</span></li>
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="r2">
+    <h2 id="r2">Un ejemplo simulado</h2>
+    <p>La misma estrategia en los tres casos: 45 % de acierto, ganancia media de 1,6R y unas 1,5 operaciones al día. Hasta 90 días hábiles por fase y 4.000 simulaciones por celda.</p>
+    <ul style="padding-left:20px;margin:8px 0">
+      <li><b>2 fases:</b> metas de 10 % y 5 %, pérdida diaria 5 %, pérdida total 10 % fija, mínimo 4 días operados.</li>
+      <li><b>1 fase estricta:</b> meta de 10 %, pérdida diaria 3 %, pérdida total 10 % trailing al cierre del día, y el mejor día no puede superar la mitad de la ganancia.</li>
+      <li><b>1 fase holgada:</b> meta de 10 % con los mismos límites que la de 2 fases.</li>
+    </ul>
+    <p class="note">Arriba, el % de intentos que pasan. Abajo, los días hábiles típicos (mediana) de los que pasan. En negrita, el mejor resultado de cada columna.</p>
+    <div class="panel" style="overflow-x:auto">
+      <table style="border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums">
+        <thead><tr style="text-align:left;color:var(--muted);font-size:13px;vertical-align:bottom"><th style="padding:6px 4px">Riesgo</th><th style="padding:6px 4px">2 fases</th><th style="padding:6px 4px">1 fase<br>estricta</th><th style="padding:6px 4px">1 fase<br>holgada</th></tr></thead>
+        <tbody><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">0,5 %</td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">59 %<br><span style="color:var(--muted);font-size:13px">83 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">67 %<br><span style="color:var(--muted);font-size:13px">51 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">67 %<br><span style="color:var(--muted);font-size:13px">51 días</span></td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">0,75 %</td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap"><b>77 %</b><br><span style="color:var(--muted);font-size:13px">59 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap"><b>68 %</b><br><span style="color:var(--muted);font-size:13px">32 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap"><b>83 %</b><br><span style="color:var(--muted);font-size:13px">35 días</span></td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">1 %</td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">76 %<br><span style="color:var(--muted);font-size:13px">44 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">43 %<br><span style="color:var(--muted);font-size:13px">17 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap"><b>83 %</b><br><span style="color:var(--muted);font-size:13px">26 días</span></td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">1,5 %</td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">61 %<br><span style="color:var(--muted);font-size:13px">25 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">21 %<br><span style="color:var(--muted);font-size:13px">8 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">75 %<br><span style="color:var(--muted);font-size:13px">15 días</span></td></tr><tr style="border-top:1px solid var(--line)"><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">2 %</td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">40 %<br><span style="color:var(--muted);font-size:13px">16 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">28 %<br><span style="color:var(--muted);font-size:13px">7 días</span></td><td style="padding:8px 4px;vertical-align:top;white-space:nowrap">59 %<br><span style="color:var(--muted);font-size:13px">9 días</span></td></tr></tbody>
+      </table>
+    </div>
+    <p>Con 1 % de riesgo, en la de 1 fase estricta el 54 % de los intentos termina por la pérdida diaria; en la de 2 fases, solo el 4 %. Por eso el mismo trader con el mismo riesgo pasa de 76 % a 43 %. Con 0,5 % ocurre lo contrario: la de 1 fase estricta pasa más (67 % contra 59 %), porque en 2 fases a muchos se les acaba el tiempo del ejemplo.</p>
+    <h3 style="font:700 17px/1.3 var(--f-display);margin:22px 0 8px">Cuánto hay de suerte</h3>
+    <p>Sin ninguna ventaja, la misma volatilidad pasa como máximo el 26 % de las veces en 2 fases, el 24 % en 1 fase estricta y el 44 % en 1 fase holgada. Una evaluación más fácil también deja pasar más suerte: aprobarla prueba menos sobre tu estrategia, y la cuenta fondeada suele tener límites parecidos.</p>
+    <h3 style="font:700 17px/1.3 var(--f-display);margin:22px 0 8px">Cómo elegir</h3>
+    <ul style="padding-left:20px;margin:8px 0">
+      <li>Mira primero la pérdida diaria y divídela por tu riesgo. Si da 3 o menos, baja el riesgo o elige otra cuenta.</li>
+      <li>Revisa si la pérdida total es fija o trailing, y si hay regla de mejor día.</li>
+      <li>Compara precio ÷ probabilidad de pasar, no solo el precio.</li>
+      <li>Si arriesgas 0,5 % o menos, la de 1 fase te ahorra semanas. Si arriesgas 1 %, la de 2 fases te da más margen que una de 1 fase estricta.</li>
+    </ul>
+    <p class="note">Son simulaciones, no resultados reales. No incluyen comisiones, deslizamiento ni el resultado abierto dentro del día (con él, el riesgo real de pérdida diaria es algo mayor). Las reglas son ejemplos: cada cuenta tiene las suyas.</p>
+  </section>
+
+  <section class="cta" aria-labelledby="r3">
+    <div>
+      <h2 id="r3" style="margin:0;font:700 20px/1.2 var(--f-display)">Compara las dos con tus números</h2>
+      <p>El simulador trae las reglas de 1 fase y de 2 fases listas para elegir, y puedes cambiarlas. Pon tu % de acierto y tu ganancia media, o pega tus operaciones reales. Gratis, sin registro y todo en tu navegador.</p>
+    </div>
+    <a class="btn" href="./">Abrir el simulador</a>
+  </section>
+
+  <section class="section" aria-labelledby="r4">
+    <h2 id="r4">Preguntas frecuentes</h2>
+    <details><summary>¿Qué es más fácil de pasar, un challenge de 1 fase o de 2 fases?</summary><p>Con los mismos límites, el de 1 fase: en el ejemplo simulado, 83 % contra 77 % con el mejor riesgo de cada uno. Pero si el de 1 fase tiene pérdida diaria de 3 % y drawdown trailing, baja a 68 % y el de 2 fases resulta más fácil.</p></details>
+    <details><summary>¿Cuánto arriesgar por operación en un challenge de 1 fase?</summary><p>Con pérdida diaria de 3 %, lo mejor en el ejemplo fue 0,5 a 0,75 % por operación (67 a 68 %). Con 1 % bajó a 43 %, porque 3 pérdidas en un día ya tocan el límite.</p></details>
+    <details><summary>¿Cuál se pasa más rápido?</summary><p>El de 1 fase. Con 0,75 % de riesgo, quien pasa tarda típicamente 32 a 35 días hábiles, contra 59 en el de 2 fases.</p></details>
+    <details><summary>¿Conviene pagar más por un challenge de 1 fase?</summary><p>Depende de tu probabilidad en cada uno. Divide el precio por la probabilidad de pasar y compara ese costo esperado, además de las reglas de la cuenta fondeada.</p></details>
+  </section>
+
+  <footer>
+    <p class="note">Herramienta independiente, sin afiliación con ninguna prop firm. No es asesoría financiera; operar con apalancamiento implica riesgo de pérdida. <a href="./">Simulador</a> · <a href="probabilidad-pasar-challenge.html">Guía: probabilidad de pasar</a> · <a href="drawdown-fijo-vs-trailing.html">Guía: drawdown fijo vs. trailing</a> · <a href="riesgo-por-operacion-challenge.html">Guía: cuánto arriesgar por operación</a> · <a href="costo-real-challenge.html">Guía: costo real de fondearse</a> · <a href="rachas-de-perdidas.html">Guía: rachas de pérdidas</a> · <a href="cuanto-tarda-pasar-challenge.html">Guía: cuánto se tarda en pasar</a> · <a href="privacidad.html">Privacidad</a></p>
+  </footer>
+</div>
+<script data-goatcounter="https://felipefg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
